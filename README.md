@@ -140,7 +140,7 @@ source venv/bin/activate
 
 ### 3. Install Dependencies
 
-A `requirements.txt` file will be provided as the project dependencies are finalized.
+pip install -r requirements.txt
 
 ### 4. Run the Backend
 
