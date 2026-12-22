@@ -1,13 +1,7 @@
-
-import os
-
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker, declarative_base
 
-DATABASE_URL = os.getenv(
-    "DATABASE_URL",
-    "postgresql+psycopg2://localhost:5432/healthcare_db"
-)
+DATABASE_URL = "postgresql+psycopg2://krishna@localhost:5432/healthcare_db"
 
 engine = create_engine(DATABASE_URL)
 
