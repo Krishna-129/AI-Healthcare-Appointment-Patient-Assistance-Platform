@@ -1,8 +1,9 @@
-from fastapi import APIRouter
+from fastapi import APIRouter, HTTPException, status
 from schemas.doctor_schema import DoctorCreate, DoctorUpdate
 from services import doctor_service
-
 router = APIRouter()
+
+
 
 
 # CREATE DOCTOR
